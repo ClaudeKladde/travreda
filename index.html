@@ -504,7 +504,7 @@
   </div>
   <p id="manual-status" class="status-msg" role="status"></p>
 
-  <span class="update-line">Vibe kodad med Claude av Travkladde, senast uppdaterad 2026-11-27 18:34</span>
+  <span class="update-line">Vibe kodad med Claude av Travkladde, senast uppdaterad 2026-11-29 00:18</span>
 
 </div>
 
@@ -1277,7 +1277,10 @@
           if(mine === 0){ return; }
           anyCorrect = true;
           var info = resultPayouts[n];
-          if(info.movedDividend || info.payout == null){
+          if(info.jackpot){
+            html += "<li>" + n + " rätt: " + mine + " " + (mine === 1 ? "rad" : "rader") +
+              " — ingen utdelning, potten gick vidare till jackpot.</li>";
+          } else if(info.movedDividend || info.payout == null){
             html += "<li>" + n + " rätt: " + mine + " " + (mine === 1 ? "rad" : "rader") +
               " — utdelningen flyttades till en annan pott.</li>";
           } else {
@@ -1333,6 +1336,41 @@
     container.innerHTML = html;
   }
 
+  // Kandidat-id:n för en omgång utan bankod i filen, i prioritetsordning:
+  // omgångar som exporterats från appen (sparas vid nedladdning), den laddade
+  // omgången, den sparade omgången och data/games.json. Varje id prövas mot
+  // /games/{id} och godtas bara om typ och antal avdelningar stämmer.
+  function findGameWithoutTrackcode(betType, date){
+    var ids = [];
+    function add(id){ if(id && ids.indexOf(id) === -1 && id.indexOf(betType + "_" + date + "_") === 0){ ids.push(id); } }
+    try {
+      var exported = JSON.parse(localStorage.getItem(EXPORTED_GAMES_KEY) || "{}");
+      add(exported[betType + "_" + date]);
+    } catch(e){}
+    if(currentGame){ add(currentGame.id); }
+    try {
+      var saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || "null");
+      if(saved && saved.game){ add(saved.game.id); }
+    } catch(e){}
+    return fetchJson("data/games.json").then(function(data){
+      ((data && data.games) || []).forEach(function(g){ add(g.id); });
+    }).catch(function(){}).then(function(){
+      // Arkiv över tidigare omgångar, skrivs av GitHub Action (fetch_games.py).
+      return fetchJson("data/past_games.json").then(function(data){
+        add(((data && data.games) || {})[betType + "_" + date]);
+      }).catch(function(){});
+    }).then(function(){
+      var tryNext = function(i){
+        if(i >= ids.length){ return Promise.reject(new Error("not found")); }
+        return fetchJson(API_BASE + "/games/" + ids[i]).then(function(data){
+          if(data && data.races && data.races.length === LEG_COUNT[betType]){ return data; }
+          return tryNext(i + 1);
+        }).catch(function(){ return tryNext(i + 1); });
+      };
+      return tryNext(0);
+    });
+  }
+
   function resolveAndRenderRattning(betType, date, track){
     var statusEl = document.getElementById("rattning-status");
     statusEl.className = "status-msg";
@@ -1371,10 +1409,20 @@
       if(COUPON_HAS_TRACKCODE[parsed.betType] && firstCoupon.trackcode != null){
         resolveAndRenderRattning(parsed.betType, firstCoupon.date, String(firstCoupon.trackcode));
       } else {
-        bankodWrap.hidden = false;
+        // V75/GS75/V64 har ingen bankod i filen. Försök först hitta omgången
+        // automatiskt (exporterade omgångar, laddad omgång, omgångslistan);
+        // bara om det misslyckas behöver bankoden matas in manuellt.
         statusEl.className = "status-msg";
-        statusEl.textContent = parsed.betType + " har ingen bankod i filen — ange bankoden manuellt nedan.";
-        document.getElementById("rattning-bankod").focus();
+        statusEl.textContent = "Söker efter omgången …";
+        findGameWithoutTrackcode(parsed.betType, firstCoupon.date).then(function(data){
+          statusEl.textContent = "";
+          renderRattning(rattningParsed.coupons, parsed.betType, data);
+        }).catch(function(){
+          bankodWrap.hidden = false;
+          statusEl.className = "status-msg";
+          statusEl.textContent = parsed.betType + " har ingen bankod i filen och omgången kunde inte hittas automatiskt — ange bankoden manuellt nedan (till exempel 5 för Solvalla).";
+          document.getElementById("rattning-bankod").focus();
+        });
       }
     };
     reader.onerror = function(){
@@ -1402,6 +1450,7 @@
   });
 
   var STORAGE_KEY = "travreda-state-v1";
+  var EXPORTED_GAMES_KEY = "travreda-exported-games";
 
   function saveState(){
     if(!currentGame){ return; }
@@ -2792,6 +2841,13 @@
       return row.map(function(nr){ return [nr]; });
     });
     var xml = generateXml(coupons, currentGame);
+    // Kom ihåg spel-id:t så att Rätta system hittar omgången automatiskt
+    // även för spelformer utan bankod i filen (V75/GS75/V64).
+    try {
+      var exported = JSON.parse(localStorage.getItem(EXPORTED_GAMES_KEY) || "{}");
+      exported[currentGame.type + "_" + currentGame.date] = currentGame.id;
+      localStorage.setItem(EXPORTED_GAMES_KEY, JSON.stringify(exported));
+    } catch(e){}
     var crcHex = crc16HexFromString(xml);
     var blob = new Blob([xml], { type: "application/xml" });
     var url = URL.createObjectURL(blob);

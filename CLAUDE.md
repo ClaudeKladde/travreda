@@ -875,6 +875,27 @@ jackpotomgångar.
 - **Inte anpassat:** "Rätta system" läser inte `v7`-attributet — en
   V7-fil rättas som vanlig V75 (visar 5/6 rätt och vanlig 7-rätts-
   utdelning).
+- **Rätta system för V75 (fixat 2026-11-28, efter användarens första
+  riktiga V75-inlämning — inlämningen gick bra, rättningen inte):** V75
+  (liksom GS75/V64) har ingen bankod i filen, så vyn krävde tidigare att
+  bankoden matades in manuellt — lätt att missa/inte veta. Nu söker
+  `findGameWithoutTrackcode()` automatiskt fram spel-id:t, i ordning:
+  omgångar exporterade från appen (`travreda-exported-games` i
+  localStorage, `{"V75_2026-11-28": "V75_2026-11-28_5_5"}`, sparas vid
+  "Ladda ner ATG-fil"), laddad omgång, sparad omgång, `data/games.json`
+  och ett nytt arkiv **`data/past_games.json`** (skrivs av
+  `scripts/fetch_games.py` för V75/GS75/V64, sparas 400 dagar; workflowen
+  committar nu även den filen). Varje kandidat prövas mot `/games/{id}`.
+  Bara om inget hittas visas bankodsfältet (med exemplet "5 för
+  Solvalla").
+- **Jackpot-text i rättningen:** `result.payouts[N]` kan vara
+  `{systems, jackpot: true}` utan `payout` (5 rätt på premiären) —
+  visas nu som "ingen utdelning, potten gick vidare till jackpot"
+  istället för den missvisande "flyttades till en annan pott".
+  Verifierat mot riktig resultatdata för `V75_2026-11-28_5_5`: 7 rätt
+  3538 kr, 6 rätt 46 kr, 5 rätt jackpot — matchar ATG.
+- **Boost** (`result.boostInfo`, ATG:s tilläggsspel) hanteras inte i
+  rättningen — filen innehåller ingen boostinformation.
 
 ### Spelformer — V85, V75, V86, GS75, V64, V5
 

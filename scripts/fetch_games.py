@@ -20,6 +20,12 @@ API_BASE = "https://www.atg.se/services/racinginfo/v1/api"
 BET_TYPES = ["V85", "V75", "V86", "GS75", "V64", "V5"]
 DAYS_AHEAD = 10
 OUT_PATH = "data/games.json"
+# Arkiv över tidigare omgångar för spelformer UTAN bankod i ATG-filen
+# (V75/GS75/V64) — så att "Rätta system" i appen kan hitta spel-id:t för en
+# inlämnad fil även efter att omgången försvunnit ur games.json.
+PAST_PATH = "data/past_games.json"
+PAST_TYPES = {"V75", "GS75", "V64"}
+PAST_KEEP_DAYS = 400
 
 
 def fetch_json(url):
@@ -103,6 +109,21 @@ def main():
         f.write("\n")
 
     print(f"Wrote {len(games)} games to {OUT_PATH}")
+
+    try:
+        with open(PAST_PATH, encoding="utf-8") as f:
+            past = json.load(f).get("games", {})
+    except (OSError, ValueError):
+        past = {}
+    for g in games:
+        if g["type"] in PAST_TYPES:
+            past[f'{g["type"]}_{g["date"]}'] = g["id"]
+    cutoff = (today - timedelta(days=PAST_KEEP_DAYS)).isoformat()
+    past = {k: v for k, v in sorted(past.items()) if k.split("_", 1)[1] >= cutoff}
+    with open(PAST_PATH, "w", encoding="utf-8") as f:
+        json.dump({"games": past}, f, ensure_ascii=False, indent=2)
+        f.write("\n")
+    print(f"Wrote {len(past)} past games to {PAST_PATH}")
 
 
 if __name__ == "__main__":
