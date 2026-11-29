@@ -471,6 +471,7 @@
   </div>
 
   <h2 id="heading-start" tabindex="-1">Kommande omgångar</h2>
+  <button type="button" id="btn-refresh-games">Uppdatera omgångar</button>
   <p id="games-list-status">Laddar…</p>
   <div id="games-list"></div>
 
@@ -504,7 +505,7 @@
   </div>
   <p id="manual-status" class="status-msg" role="status"></p>
 
-  <span class="update-line">Vibe kodad med Claude av Travkladde, senast uppdaterad 2026-11-29 00:18</span>
+  <span class="update-line">Vibe kodad med Claude av Travkladde, senast uppdaterad 2026-11-29 22:10</span>
 
 </div>
 
@@ -879,7 +880,11 @@
     menuToggle.setAttribute("aria-expanded", String(!expanded));
     mainMenu.hidden = expanded;
   });
-  document.getElementById("menu-startsida").addEventListener("click", function(){ showView("start"); });
+  document.getElementById("menu-startsida").addEventListener("click", function(){
+    showView("start");
+    // Färsk omgångslista varje gång man går till startsidan via menyn.
+    loadGamesList(false);
+  });
   document.getElementById("menu-villkor").addEventListener("click", function(){ showView("villkor"); });
   document.getElementById("menu-rattning").addEventListener("click", function(){ showView("rattning"); });
   document.getElementById("menu-installningar").addEventListener("click", function(){ showView("installningar"); });
@@ -1038,10 +1043,21 @@
 
   // ---------- Vy: välj omgång ----------
 
-  function loadGamesList(){
+  // announce: läs upp resultatet via #global-status (knappen "Uppdatera
+  // omgångar"). Hämtar alltid förbi webbläsarens cache (GitHub Pages låter
+  // annars en gammal kopia ligga kvar i upp till tio minuter), och utan att
+  // ladda om sidan — så det pågående systemet ligger kvar orört.
+  function loadGamesList(announce){
     var statusEl = document.getElementById("games-list-status");
     var listEl = document.getElementById("games-list");
-    fetchJson("data/games.json").then(function(data){
+    fetch("data/games.json?t=" + Date.now(), { cache: "no-store" }).then(function(resp){
+      if(!resp.ok){ throw new Error("HTTP " + resp.status); }
+      return resp.json();
+    }).then(function(data){
+      if(announce){
+        var now = new Date();
+        setGlobalStatus("Omgångslistan uppdaterad kl " + pad(now.getHours()) + ":" + pad(now.getMinutes()) + ".");
+      }
       var games = (data && data.games) || [];
       if(games.length === 0){
         statusEl.textContent = "Inga kommande omgångar hittades. Använd manuell inmatning nedan.";
@@ -1073,8 +1089,13 @@
       });
     }).catch(function(){
       statusEl.textContent = "Kunde inte hämta listan över kommande omgångar. Använd manuell inmatning nedan.";
+      if(announce){ setGlobalStatus("Kunde inte uppdatera omgångslistan."); }
     });
   }
+
+  document.getElementById("btn-refresh-games").addEventListener("click", function(){
+    loadGamesList(true);
+  });
 
   function formatDateTime(dateStr, startTime){
     if(!startTime){ return dateStr; }

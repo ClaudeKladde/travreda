@@ -825,6 +825,20 @@ datum + bankod + speltyp, appen provar spel-id med startavdelning 1–12 mot
 den öppna `/games/{id}`-endpointen tills rätt omgång hittas — ren
 klientsidig lösning, inget nytt serveranrop behövs.
 
+**Uppdatera omgångslistan utan omladdning (byggd efter uttrycklig
+begäran):** en omladdning av sidan återställer alltid senast sparade
+omgång och hoppar till avdelningsvyn (skyddet mot Safaris
+flikrensning), så det gick inte att "ladda om" startsidan för att se nya
+omgångar. Nu finns **`#btn-refresh-games`** ("Uppdatera omgångar")
+direkt under rubriken "Kommande omgångar", och listan hämtas dessutom om
+automatiskt varje gång man går till startsidan via menyn
+(`#menu-startsida`). `loadGamesList(announce)` hämtar
+`data/games.json?t={tid}` med `cache:"no-store"` (GitHub Pages tillåter
+annars en cachad kopia i ~10 min) och läser vid knapptryck upp "Omgångs-
+listan uppdaterad kl HH:MM." via `#global-status`. Det pågående systemet
+påverkas inte. Själva `games.json` uppdateras fortfarande bara när
+GitHub Action körs (var 6:e timme).
+
 **Egna rubriker per speltyp på Startsidan** (byggt efter uttrycklig
 begäran) — `loadGamesList()` grupperar inte längre alla hämtade omgångar i
 en enda lista, utan bygger en `<h3>{TYP}</h3>` + egen `<ul class="game-list">`
