@@ -1,42 +1,6 @@
 {
-  "updated": "2026-11-28T23:00:33Z",
+  "updated": "2026-11-29T04:05:56Z",
   "games": [
-    {
-      "type": "V5",
-      "id": "V5_2026-11-28_54_2",
-      "date": "2026-11-28",
-      "startTime": "2026-11-28T13:26:19",
-      "status": "results",
-      "trackId": 54,
-      "trackName": "Ålborg"
-    },
-    {
-      "type": "V75",
-      "id": "V75_2026-11-28_5_5",
-      "date": "2026-11-28",
-      "startTime": "2026-11-28T15:02:01",
-      "status": "results",
-      "trackId": 5,
-      "trackName": "Solvalla"
-    },
-    {
-      "type": "V5",
-      "id": "V5_2026-11-28_5_7",
-      "date": "2026-11-28",
-      "startTime": "2026-11-28T15:46:45",
-      "status": "results",
-      "trackId": 5,
-      "trackName": "Solvalla"
-    },
-    {
-      "type": "V5",
-      "id": "V5_2026-11-28_8_2",
-      "date": "2026-11-28",
-      "startTime": "2026-11-28T18:47:39",
-      "status": "results",
-      "trackId": 8,
-      "trackName": "Axevalla"
-    },
     {
       "type": "GS75",
       "id": "GS75_2026-11-29_33_4",
