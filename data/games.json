@@ -1,24 +1,6 @@
 {
-  "updated": "2026-11-29T23:23:59Z",
+  "updated": "2026-11-30T04:39:56Z",
   "games": [
-    {
-      "type": "GS75",
-      "id": "GS75_2026-11-29_33_4",
-      "date": "2026-11-29",
-      "startTime": "2026-11-29T15:00:26",
-      "status": "results",
-      "trackId": 33,
-      "trackName": "Östersund"
-    },
-    {
-      "type": "V5",
-      "id": "V5_2026-11-29_77_4",
-      "date": "2026-11-29",
-      "startTime": "2026-11-29T19:25:49",
-      "status": "results",
-      "trackId": 77,
-      "trackName": "Bergen"
-    },
     {
       "type": "V5",
       "id": "V5_2026-11-30_15_4",
