@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-05T14:46:19Z",
+  "updated": "2026-12-05T23:31:01Z",
   "games": [
     {
       "type": "V5",
       "id": "V5_2026-12-05_54_2",
       "date": "2026-12-05",
       "startTime": "2026-12-05T14:24:45",
-      "status": "ongoing",
+      "status": "results",
       "trackId": 54,
       "trackName": "Århus"
     },
@@ -15,7 +15,7 @@
       "id": "V75_2026-12-05_6_5",
       "date": "2026-12-05",
       "startTime": "2026-12-05T15:00:52",
-      "status": "ongoing",
+      "status": "results",
       "trackId": 6,
       "trackName": "Åby"
     },
@@ -23,8 +23,8 @@
       "type": "V5",
       "id": "V5_2026-12-05_6_7",
       "date": "2026-12-05",
-      "startTime": "2026-12-05T15:48:00",
-      "status": "bettable",
+      "startTime": "2026-12-05T15:48:29",
+      "status": "results",
       "trackId": 6,
       "trackName": "Åby"
     },
