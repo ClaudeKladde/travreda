@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-06T04:26:20Z",
+  "updated": "2026-12-06T14:45:25Z",
   "games": [
     {
       "type": "V5",
       "id": "V5_2026-12-06_55_6",
       "date": "2026-12-06",
-      "startTime": "2026-12-06T14:13:00",
-      "status": "bettable",
+      "startTime": "2026-12-06T14:14:26",
+      "status": "results",
       "trackId": 55,
       "trackName": "Charlottenlund"
     },
@@ -14,8 +14,8 @@
       "type": "GS75",
       "id": "GS75_2026-12-06_23_4",
       "date": "2026-12-06",
-      "startTime": "2026-12-06T15:00:00",
-      "status": "bettable",
+      "startTime": "2026-12-06T15:01:07",
+      "status": "ongoing",
       "trackId": 23,
       "trackName": "Romme"
     },
