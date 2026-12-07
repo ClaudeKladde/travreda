@@ -1,33 +1,6 @@
 {
-  "updated": "2026-12-06T23:40:26Z",
+  "updated": "2026-12-07T04:47:41Z",
   "games": [
-    {
-      "type": "V5",
-      "id": "V5_2026-12-06_55_6",
-      "date": "2026-12-06",
-      "startTime": "2026-12-06T14:14:26",
-      "status": "results",
-      "trackId": 55,
-      "trackName": "Charlottenlund"
-    },
-    {
-      "type": "GS75",
-      "id": "GS75_2026-12-06_23_4",
-      "date": "2026-12-06",
-      "startTime": "2026-12-06T15:01:07",
-      "status": "results",
-      "trackId": 23,
-      "trackName": "Romme"
-    },
-    {
-      "type": "V5",
-      "id": "V5_2026-12-06_83_5",
-      "date": "2026-12-06",
-      "startTime": "2026-12-06T19:38:04",
-      "status": "cancelled",
-      "trackId": 83,
-      "trackName": "Orkla"
-    },
     {
       "type": "V5",
       "id": "V5_2026-12-07_18_4",
