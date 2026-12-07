@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-07T04:47:41Z",
+  "updated": "2026-12-07T17:39:40Z",
   "games": [
     {
       "type": "V5",
       "id": "V5_2026-12-07_18_4",
       "date": "2026-12-07",
-      "startTime": "2026-12-07T13:26:00",
-      "status": "bettable",
+      "startTime": "2026-12-07T13:28:21",
+      "status": "results",
       "trackId": 18,
       "trackName": "Halmstad"
     },
@@ -14,8 +14,8 @@
       "type": "V5",
       "id": "V5_2026-12-07_54_3",
       "date": "2026-12-07",
-      "startTime": "2026-12-07T17:36:00",
-      "status": "bettable",
+      "startTime": "2026-12-07T17:37:37",
+      "status": "ongoing",
       "trackId": 54,
       "trackName": "Ålborg"
     },
@@ -110,11 +110,38 @@
       "trackName": "Åby"
     },
     {
+      "type": "V5",
+      "id": "V5_2026-12-10_82_4",
+      "date": "2026-12-10",
+      "startTime": "2026-12-10T20:05:00",
+      "status": "upcoming",
+      "trackId": 82,
+      "trackName": "Jarlsberg"
+    },
+    {
+      "type": "V64",
+      "id": "V64_2026-12-11_23_4",
+      "date": "2026-12-11",
+      "startTime": "2026-12-11T19:30:00",
+      "status": "upcoming",
+      "trackId": 23,
+      "trackName": "Romme"
+    },
+    {
+      "type": "V5",
+      "id": "V5_2026-12-11_96_6",
+      "date": "2026-12-11",
+      "startTime": "2026-12-11T20:05:00",
+      "status": "upcoming",
+      "trackId": 96,
+      "trackName": "Biri"
+    },
+    {
       "type": "V75",
       "id": "V75_2026-12-12_33_5",
       "date": "2026-12-12",
       "startTime": "2026-12-12T15:00:00",
-      "status": "upcoming",
+      "status": "bettable",
       "trackId": 33,
       "trackName": "Östersund"
     },
@@ -123,7 +150,7 @@
       "id": "V5_2026-12-12_33_7",
       "date": "2026-12-12",
       "startTime": "2026-12-12T15:46:00",
-      "status": "upcoming",
+      "status": "bettable",
       "trackId": 33,
       "trackName": "Östersund"
     }
