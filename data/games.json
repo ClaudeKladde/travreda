@@ -1,33 +1,6 @@
 {
-  "updated": "2026-12-08T17:17:00Z",
+  "updated": "2026-12-09T02:56:35Z",
   "games": [
-    {
-      "type": "V5",
-      "id": "V5_2026-12-08_9_4",
-      "date": "2026-12-08",
-      "startTime": "2026-12-08T13:27:22",
-      "status": "results",
-      "trackId": 9,
-      "trackName": "Bergsåker"
-    },
-    {
-      "type": "V5",
-      "id": "V5_2026-12-08_14_3",
-      "date": "2026-12-08",
-      "startTime": "2026-12-08T18:30:00",
-      "status": "bettable",
-      "trackId": 14,
-      "trackName": "Eskilstuna"
-    },
-    {
-      "type": "V64",
-      "id": "V64_2026-12-08_8_4",
-      "date": "2026-12-08",
-      "startTime": "2026-12-08T19:30:00",
-      "status": "bettable",
-      "trackId": 8,
-      "trackName": "Axevalla"
-    },
     {
       "type": "V5",
       "id": "V5_2026-12-09_15_4",
@@ -144,6 +117,24 @@
       "status": "upcoming",
       "trackId": 83,
       "trackName": "Orkla"
+    },
+    {
+      "type": "V5",
+      "id": "V5_2026-12-14_32_4",
+      "date": "2026-12-14",
+      "startTime": "2026-12-14T13:26:00",
+      "status": "upcoming",
+      "trackId": 32,
+      "trackName": "Örebro"
+    },
+    {
+      "type": "V64",
+      "id": "V64_2026-12-14_12_4",
+      "date": "2026-12-14",
+      "startTime": "2026-12-14T19:30:00",
+      "status": "upcoming",
+      "trackId": 12,
+      "trackName": "Bollnäs"
     }
   ]
 }
