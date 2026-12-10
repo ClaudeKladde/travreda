@@ -1,42 +1,6 @@
 {
-  "updated": "2026-12-09T19:30:21Z",
+  "updated": "2026-12-10T11:42:04Z",
   "games": [
-    {
-      "type": "V5",
-      "id": "V5_2026-12-09_15_4",
-      "date": "2026-12-09",
-      "startTime": "2026-12-09T13:27:25",
-      "status": "results",
-      "trackId": 15,
-      "trackName": "Färjestad"
-    },
-    {
-      "type": "V5",
-      "id": "V5_2026-12-09_5_2",
-      "date": "2026-12-09",
-      "startTime": "2026-12-09T18:39:44",
-      "status": "results",
-      "trackId": 5,
-      "trackName": "Solvalla"
-    },
-    {
-      "type": "V5",
-      "id": "V5_2026-12-09_7_2",
-      "date": "2026-12-09",
-      "startTime": "2026-12-09T18:53:39",
-      "status": "ongoing",
-      "trackId": 7,
-      "trackName": "Jägersro"
-    },
-    {
-      "type": "V86",
-      "id": "V86_2026-12-09_40_1",
-      "date": "2026-12-09",
-      "startTime": "2026-12-09T20:30:30",
-      "status": "bettable",
-      "trackId": 40,
-      "trackName": "Flera banor"
-    },
     {
       "type": "V5",
       "id": "V5_2026-12-10_16_4",
@@ -96,7 +60,7 @@
       "id": "V5_2026-12-12_54_2",
       "date": "2026-12-12",
       "startTime": "2026-12-12T13:20:00",
-      "status": "upcoming",
+      "status": "bettable",
       "trackId": 54,
       "trackName": "Odense"
     },
@@ -123,7 +87,7 @@
       "id": "GS75_2026-12-13_14_4",
       "date": "2026-12-13",
       "startTime": "2026-12-13T15:00:00",
-      "status": "upcoming",
+      "status": "bettable",
       "trackId": 14,
       "trackName": "Eskilstuna"
     },
@@ -159,7 +123,7 @@
       "id": "V5_2026-12-15_27_4",
       "date": "2026-12-15",
       "startTime": "2026-12-15T13:26:00",
-      "status": "upcoming",
+      "status": "bettable",
       "trackId": 27,
       "trackName": "Umåker"
     }
