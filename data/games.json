@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-11T04:51:02Z",
+  "updated": "2026-12-11T22:30:43Z",
   "games": [
     {
       "type": "V5",
       "id": "V5_2026-12-11_54_2",
       "date": "2026-12-11",
-      "startTime": "2026-12-11T16:07:00",
-      "status": "bettable",
+      "startTime": "2026-12-11T16:07:43",
+      "status": "results",
       "trackId": 54,
       "trackName": "Skive"
     },
@@ -14,8 +14,8 @@
       "type": "V64",
       "id": "V64_2026-12-11_23_4",
       "date": "2026-12-11",
-      "startTime": "2026-12-11T19:30:00",
-      "status": "bettable",
+      "startTime": "2026-12-11T19:30:57",
+      "status": "results",
       "trackId": 23,
       "trackName": "Romme"
     },
@@ -23,8 +23,8 @@
       "type": "V5",
       "id": "V5_2026-12-11_96_6",
       "date": "2026-12-11",
-      "startTime": "2026-12-11T20:05:00",
-      "status": "bettable",
+      "startTime": "2026-12-11T20:09:11",
+      "status": "results",
       "trackId": 96,
       "trackName": "Biri"
     },
@@ -105,7 +105,7 @@
       "id": "V64_2026-12-15_7_4",
       "date": "2026-12-15",
       "startTime": "2026-12-15T19:30:00",
-      "status": "upcoming",
+      "status": "bettable",
       "trackId": 7,
       "trackName": "Jägersro"
     },
@@ -114,7 +114,7 @@
       "id": "V5_2026-12-16_8_4",
       "date": "2026-12-16",
       "startTime": "2026-12-16T13:26:00",
-      "status": "upcoming",
+      "status": "bettable",
       "trackId": 8,
       "trackName": "Axevalla"
     },
@@ -123,7 +123,7 @@
       "id": "V5_2026-12-16_5_2",
       "date": "2026-12-16",
       "startTime": "2026-12-16T18:39:00",
-      "status": "upcoming",
+      "status": "bettable",
       "trackId": 5,
       "trackName": "Solvalla"
     },
@@ -132,7 +132,7 @@
       "id": "V5_2026-12-16_78_2",
       "date": "2026-12-16",
       "startTime": "2026-12-16T18:51:00",
-      "status": "upcoming",
+      "status": "bettable",
       "trackId": 78,
       "trackName": "Bjerke"
     },
@@ -141,9 +141,27 @@
       "id": "V86_2026-12-16_40_1",
       "date": "2026-12-16",
       "startTime": "2026-12-16T20:30:00",
-      "status": "upcoming",
+      "status": "bettable",
       "trackId": 40,
       "trackName": "Flera banor"
+    },
+    {
+      "type": "V5",
+      "id": "V5_2026-12-17_22_4",
+      "date": "2026-12-17",
+      "startTime": "2026-12-17T13:26:00",
+      "status": "upcoming",
+      "trackId": 22,
+      "trackName": "Mantorp"
+    },
+    {
+      "type": "V64",
+      "id": "V64_2026-12-17_9_5",
+      "date": "2026-12-17",
+      "startTime": "2026-12-17T19:30:00",
+      "status": "upcoming",
+      "trackId": 9,
+      "trackName": "Bergsåker"
     }
   ]
 }
