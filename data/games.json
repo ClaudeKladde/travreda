@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-14T02:43:28Z",
+  "updated": "2026-12-14T23:38:19Z",
   "games": [
     {
       "type": "V5",
       "id": "V5_2026-12-14_32_4",
       "date": "2026-12-14",
-      "startTime": "2026-12-14T13:26:00",
-      "status": "bettable",
+      "startTime": "2026-12-14T13:26:49",
+      "status": "results",
       "trackId": 32,
       "trackName": "Örebro"
     },
@@ -14,8 +14,8 @@
       "type": "V64",
       "id": "V64_2026-12-14_12_4",
       "date": "2026-12-14",
-      "startTime": "2026-12-14T19:30:00",
-      "status": "bettable",
+      "startTime": "2026-12-14T19:30:30",
+      "status": "results",
       "trackId": 12,
       "trackName": "Bollnäs"
     },
@@ -92,11 +92,29 @@
       "trackName": "Bergsåker"
     },
     {
+      "type": "V5",
+      "id": "V5_2026-12-18_11_2",
+      "date": "2026-12-18",
+      "startTime": "2026-12-18T18:53:00",
+      "status": "upcoming",
+      "trackId": 11,
+      "trackName": "Boden"
+    },
+    {
+      "type": "V64",
+      "id": "V64_2026-12-18_19_4",
+      "date": "2026-12-18",
+      "startTime": "2026-12-18T19:30:00",
+      "status": "upcoming",
+      "trackId": 19,
+      "trackName": "Kalmar"
+    },
+    {
       "type": "V75",
       "id": "V75_2026-12-19_18_5",
       "date": "2026-12-19",
       "startTime": "2026-12-19T15:00:00",
-      "status": "upcoming",
+      "status": "bettable",
       "trackId": 18,
       "trackName": "Halmstad"
     },
@@ -105,7 +123,7 @@
       "id": "V5_2026-12-19_18_7",
       "date": "2026-12-19",
       "startTime": "2026-12-19T15:44:00",
-      "status": "upcoming",
+      "status": "bettable",
       "trackId": 18,
       "trackName": "Halmstad"
     }
