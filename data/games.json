@@ -1,24 +1,6 @@
 {
-  "updated": "2026-12-13T07:06:25Z",
+  "updated": "2026-12-14T02:43:28Z",
   "games": [
-    {
-      "type": "GS75",
-      "id": "GS75_2026-12-13_14_4",
-      "date": "2026-12-13",
-      "startTime": "2026-12-13T15:00:00",
-      "status": "bettable",
-      "trackId": 14,
-      "trackName": "Eskilstuna"
-    },
-    {
-      "type": "V5",
-      "id": "V5_2026-12-13_83_5",
-      "date": "2026-12-13",
-      "startTime": "2026-12-13T19:35:00",
-      "status": "bettable",
-      "trackId": 83,
-      "trackName": "Orkla"
-    },
     {
       "type": "V5",
       "id": "V5_2026-12-14_32_4",
@@ -108,6 +90,24 @@
       "status": "bettable",
       "trackId": 9,
       "trackName": "Bergsåker"
+    },
+    {
+      "type": "V75",
+      "id": "V75_2026-12-19_18_5",
+      "date": "2026-12-19",
+      "startTime": "2026-12-19T15:00:00",
+      "status": "upcoming",
+      "trackId": 18,
+      "trackName": "Halmstad"
+    },
+    {
+      "type": "V5",
+      "id": "V5_2026-12-19_18_7",
+      "date": "2026-12-19",
+      "startTime": "2026-12-19T15:44:00",
+      "status": "upcoming",
+      "trackId": 18,
+      "trackName": "Halmstad"
     }
   ]
 }
