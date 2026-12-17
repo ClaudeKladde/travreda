@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T17:34:02Z",
+  "updated": "2026-12-17T21:33:29Z",
   "games": [
     {
       "type": "V5",
@@ -23,8 +23,8 @@
       "type": "V64",
       "id": "V64_2026-12-17_9_5",
       "date": "2026-12-17",
-      "startTime": "2026-12-17T19:30:00",
-      "status": "bettable",
+      "startTime": "2026-12-17T19:34:04",
+      "status": "results",
       "trackId": 9,
       "trackName": "Bergsåker"
     },
