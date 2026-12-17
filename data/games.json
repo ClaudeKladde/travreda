@@ -1,42 +1,6 @@
 {
-  "updated": "2026-12-16T20:27:56Z",
+  "updated": "2026-12-17T03:38:35Z",
   "games": [
-    {
-      "type": "V5",
-      "id": "V5_2026-12-16_8_4",
-      "date": "2026-12-16",
-      "startTime": "2026-12-16T13:26:15",
-      "status": "results",
-      "trackId": 8,
-      "trackName": "Axevalla"
-    },
-    {
-      "type": "V5",
-      "id": "V5_2026-12-16_5_2",
-      "date": "2026-12-16",
-      "startTime": "2026-12-16T18:39:11",
-      "status": "results",
-      "trackId": 5,
-      "trackName": "Solvalla"
-    },
-    {
-      "type": "V5",
-      "id": "V5_2026-12-16_78_2",
-      "date": "2026-12-16",
-      "startTime": "2026-12-16T18:52:02",
-      "status": "results",
-      "trackId": 78,
-      "trackName": "Bjerke"
-    },
-    {
-      "type": "V86",
-      "id": "V86_2026-12-16_40_1",
-      "date": "2026-12-16",
-      "startTime": "2026-12-16T20:31:20",
-      "status": "ongoing",
-      "trackId": 40,
-      "trackName": "Flera banor"
-    },
     {
       "type": "V5",
       "id": "V5_2026-12-17_22_4",
