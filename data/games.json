@@ -1,33 +1,6 @@
 {
-  "updated": "2026-12-17T21:33:29Z",
+  "updated": "2026-12-18T02:52:06Z",
   "games": [
-    {
-      "type": "V5",
-      "id": "V5_2026-12-17_22_4",
-      "date": "2026-12-17",
-      "startTime": "2026-12-17T13:26:00",
-      "status": "cancelled",
-      "trackId": 22,
-      "trackName": "Mantorp"
-    },
-    {
-      "type": "V5",
-      "id": "V5_2026-12-17_7_5",
-      "date": "2026-12-17",
-      "startTime": "2026-12-17T16:06:00",
-      "status": "cancelled",
-      "trackId": 7,
-      "trackName": "Jägersro"
-    },
-    {
-      "type": "V64",
-      "id": "V64_2026-12-17_9_5",
-      "date": "2026-12-17",
-      "startTime": "2026-12-17T19:34:04",
-      "status": "results",
-      "trackId": 9,
-      "trackName": "Bergsåker"
-    },
     {
       "type": "V5",
       "id": "V5_2026-12-18_54_2",
