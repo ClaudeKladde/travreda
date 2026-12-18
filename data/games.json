@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T16:58:24Z",
+  "updated": "2026-12-18T21:20:45Z",
   "games": [
     {
       "type": "V5",
@@ -14,8 +14,8 @@
       "type": "V5",
       "id": "V5_2026-12-18_11_2",
       "date": "2026-12-18",
-      "startTime": "2026-12-18T18:53:00",
-      "status": "bettable",
+      "startTime": "2026-12-18T18:53:12",
+      "status": "results",
       "trackId": 11,
       "trackName": "Boden"
     },
@@ -23,8 +23,8 @@
       "type": "V64",
       "id": "V64_2026-12-18_19_4",
       "date": "2026-12-18",
-      "startTime": "2026-12-18T19:30:00",
-      "status": "bettable",
+      "startTime": "2026-12-18T19:31:20",
+      "status": "results",
       "trackId": 19,
       "trackName": "Kalmar"
     },
