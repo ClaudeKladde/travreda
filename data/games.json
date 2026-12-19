@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-19T11:06:47Z",
+  "updated": "2026-12-19T16:06:53Z",
   "games": [
     {
       "type": "V5",
       "id": "V5_2026-12-19_22_4",
       "date": "2026-12-19",
-      "startTime": "2026-12-19T12:08:00",
-      "status": "bettable",
+      "startTime": "2026-12-19T12:08:21",
+      "status": "results",
       "trackId": 22,
       "trackName": "Mantorp"
     },
@@ -14,8 +14,8 @@
       "type": "V75",
       "id": "V75_2026-12-19_18_5",
       "date": "2026-12-19",
-      "startTime": "2026-12-19T15:00:00",
-      "status": "bettable",
+      "startTime": "2026-12-19T15:01:02",
+      "status": "ongoing",
       "trackId": 18,
       "trackName": "Halmstad"
     },
@@ -23,8 +23,8 @@
       "type": "V5",
       "id": "V5_2026-12-19_18_7",
       "date": "2026-12-19",
-      "startTime": "2026-12-19T15:44:00",
-      "status": "bettable",
+      "startTime": "2026-12-19T15:54:04",
+      "status": "ongoing",
       "trackId": 18,
       "trackName": "Halmstad"
     },
