@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-21T02:49:15Z",
+  "updated": "2026-12-21T13:38:25Z",
   "games": [
     {
       "type": "V5",
       "id": "V5_2026-12-21_6_4",
       "date": "2026-12-21",
-      "startTime": "2026-12-21T13:26:00",
-      "status": "bettable",
+      "startTime": "2026-12-21T13:26:05",
+      "status": "ongoing",
       "trackId": 6,
       "trackName": "Åby"
     },
@@ -87,7 +87,7 @@
       "id": "V75_2026-12-25_27_5",
       "date": "2026-12-25",
       "startTime": "2026-12-25T15:00:00",
-      "status": "upcoming",
+      "status": "bettable",
       "trackId": 27,
       "trackName": "Umåker"
     },
@@ -96,16 +96,25 @@
       "id": "V5_2026-12-25_27_7",
       "date": "2026-12-25",
       "startTime": "2026-12-25T15:46:00",
-      "status": "upcoming",
+      "status": "bettable",
       "trackId": 27,
       "trackName": "Umåker"
+    },
+    {
+      "type": "V5",
+      "id": "V5_2026-12-25_83_1",
+      "date": "2026-12-25",
+      "startTime": "2026-12-25T17:35:00",
+      "status": "upcoming",
+      "trackId": 83,
+      "trackName": "Orkla"
     },
     {
       "type": "V75",
       "id": "V75_2026-12-26_5_5",
       "date": "2026-12-26",
       "startTime": "2026-12-26T15:00:00",
-      "status": "upcoming",
+      "status": "bettable",
       "trackId": 5,
       "trackName": "Solvalla"
     },
@@ -114,7 +123,7 @@
       "id": "V5_2026-12-26_5_7",
       "date": "2026-12-26",
       "startTime": "2026-12-26T15:46:00",
-      "status": "upcoming",
+      "status": "bettable",
       "trackId": 5,
       "trackName": "Solvalla"
     }
