@@ -1,33 +1,6 @@
 {
-  "updated": "2026-12-21T23:51:49Z",
+  "updated": "2026-12-22T04:31:00Z",
   "games": [
-    {
-      "type": "V5",
-      "id": "V5_2026-12-21_6_4",
-      "date": "2026-12-21",
-      "startTime": "2026-12-21T13:26:05",
-      "status": "results",
-      "trackId": 6,
-      "trackName": "Åby"
-    },
-    {
-      "type": "V64",
-      "id": "V64_2026-12-21_15_4",
-      "date": "2026-12-21",
-      "startTime": "2026-12-21T19:30:42",
-      "status": "results",
-      "trackId": 15,
-      "trackName": "Färjestad"
-    },
-    {
-      "type": "V5",
-      "id": "V5_2026-12-21_81_4",
-      "date": "2026-12-21",
-      "startTime": "2026-12-21T20:06:02",
-      "status": "results",
-      "trackId": 81,
-      "trackName": "Forus"
-    },
     {
       "type": "V5",
       "id": "V5_2026-12-22_9_4",
