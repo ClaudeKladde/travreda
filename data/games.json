@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-23T03:45:27Z",
+  "updated": "2026-12-23T12:46:04Z",
   "games": [
     {
       "type": "V5",
       "id": "V5_2026-12-23_8_4",
       "date": "2026-12-23",
-      "startTime": "2026-12-23T13:26:00",
-      "status": "bettable",
+      "startTime": "2026-12-23T13:26:13",
+      "status": "ongoing",
       "trackId": 8,
       "trackName": "Axevalla"
     },
@@ -42,7 +42,7 @@
       "id": "V5_2026-12-24_63_1",
       "date": "2026-12-24",
       "startTime": "2026-12-24T12:11:00",
-      "status": "upcoming",
+      "status": "bettable",
       "trackId": 63,
       "trackName": "Vincennes"
     },
@@ -114,7 +114,7 @@
       "id": "V5_2026-12-28_18_4",
       "date": "2026-12-28",
       "startTime": "2026-12-28T13:26:00",
-      "status": "upcoming",
+      "status": "bettable",
       "trackId": 18,
       "trackName": "Halmstad"
     },
@@ -123,7 +123,7 @@
       "id": "V75_2026-12-28_82_3",
       "date": "2026-12-28",
       "startTime": "2026-12-28T19:30:00",
-      "status": "upcoming",
+      "status": "bettable",
       "trackId": 82,
       "trackName": "Jarlsberg"
     },
@@ -132,7 +132,7 @@
       "id": "V5_2026-12-28_82_5",
       "date": "2026-12-28",
       "startTime": "2026-12-28T20:16:00",
-      "status": "upcoming",
+      "status": "bettable",
       "trackId": 82,
       "trackName": "Jarlsberg"
     },
@@ -141,7 +141,7 @@
       "id": "V5_2026-12-29_81_4",
       "date": "2026-12-29",
       "startTime": "2026-12-29T17:10:00",
-      "status": "upcoming",
+      "status": "bettable",
       "trackId": 81,
       "trackName": "Forus"
     },
@@ -150,7 +150,7 @@
       "id": "V75_2026-12-29_54_5",
       "date": "2026-12-29",
       "startTime": "2026-12-29T19:30:00",
-      "status": "upcoming",
+      "status": "bettable",
       "trackId": 54,
       "trackName": "Ålborg"
     },
@@ -159,7 +159,7 @@
       "id": "V5_2026-12-29_54_7",
       "date": "2026-12-29",
       "startTime": "2026-12-29T20:16:00",
-      "status": "upcoming",
+      "status": "bettable",
       "trackId": 54,
       "trackName": "Ålborg"
     },
@@ -168,7 +168,7 @@
       "id": "V5_2026-12-30_11_3",
       "date": "2026-12-30",
       "startTime": "2026-12-30T15:22:00",
-      "status": "upcoming",
+      "status": "bettable",
       "trackId": 11,
       "trackName": "Boden"
     }
