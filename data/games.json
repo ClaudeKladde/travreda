@@ -1,24 +1,6 @@
 {
-  "updated": "2026-12-22T22:33:11Z",
+  "updated": "2026-12-23T03:45:27Z",
   "games": [
-    {
-      "type": "V5",
-      "id": "V5_2026-12-22_9_4",
-      "date": "2026-12-22",
-      "startTime": "2026-12-22T13:26:45",
-      "status": "results",
-      "trackId": 9,
-      "trackName": "Bergsåker"
-    },
-    {
-      "type": "V64",
-      "id": "V64_2026-12-22_7_4",
-      "date": "2026-12-22",
-      "startTime": "2026-12-22T19:30:11",
-      "status": "results",
-      "trackId": 7,
-      "trackName": "Jägersro"
-    },
     {
       "type": "V5",
       "id": "V5_2026-12-23_8_4",
