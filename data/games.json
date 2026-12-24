@@ -1,33 +1,6 @@
 {
-  "updated": "2026-12-23T22:19:52Z",
+  "updated": "2026-12-24T03:49:06Z",
   "games": [
-    {
-      "type": "V5",
-      "id": "V5_2026-12-23_8_4",
-      "date": "2026-12-23",
-      "startTime": "2026-12-23T13:26:13",
-      "status": "results",
-      "trackId": 8,
-      "trackName": "Axevalla"
-    },
-    {
-      "type": "V75",
-      "id": "V75_2026-12-23_12_5",
-      "date": "2026-12-23",
-      "startTime": "2026-12-23T20:31:23",
-      "status": "results",
-      "trackId": 12,
-      "trackName": "Bollnäs"
-    },
-    {
-      "type": "V5",
-      "id": "V5_2026-12-23_12_7",
-      "date": "2026-12-23",
-      "startTime": "2026-12-23T21:15:04",
-      "status": "results",
-      "trackId": 12,
-      "trackName": "Bollnäs"
-    },
     {
       "type": "V64",
       "id": "V64_2026-12-24_54_1",
