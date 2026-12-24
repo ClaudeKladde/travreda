@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T12:51:49Z",
+  "updated": "2026-12-24T22:15:28Z",
   "games": [
     {
       "type": "V64",
@@ -15,7 +15,7 @@
       "id": "V5_2026-12-24_63_1",
       "date": "2026-12-24",
       "startTime": "2026-12-24T12:17:29",
-      "status": "ongoing",
+      "status": "results",
       "trackId": 63,
       "trackName": "Vincennes"
     },
