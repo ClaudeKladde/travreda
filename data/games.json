@@ -1,24 +1,6 @@
 {
-  "updated": "2026-12-24T22:15:28Z",
+  "updated": "2026-12-25T03:33:09Z",
   "games": [
-    {
-      "type": "V64",
-      "id": "V64_2026-12-24_54_1",
-      "date": "2026-12-24",
-      "startTime": "2026-12-24T11:01:18",
-      "status": "results",
-      "trackId": 54,
-      "trackName": "Skive"
-    },
-    {
-      "type": "V5",
-      "id": "V5_2026-12-24_63_1",
-      "date": "2026-12-24",
-      "startTime": "2026-12-24T12:17:29",
-      "status": "results",
-      "trackId": 63,
-      "trackName": "Vincennes"
-    },
     {
       "type": "V75",
       "id": "V75_2026-12-25_27_5",
