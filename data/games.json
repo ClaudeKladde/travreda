@@ -1,33 +1,6 @@
 {
-  "updated": "2026-12-25T22:14:24Z",
+  "updated": "2026-12-26T03:30:54Z",
   "games": [
-    {
-      "type": "V75",
-      "id": "V75_2026-12-25_27_5",
-      "date": "2026-12-25",
-      "startTime": "2026-12-25T16:04:39",
-      "status": "results",
-      "trackId": 27,
-      "trackName": "Umåker"
-    },
-    {
-      "type": "V5",
-      "id": "V5_2026-12-25_27_7",
-      "date": "2026-12-25",
-      "startTime": "2026-12-25T17:00:05",
-      "status": "results",
-      "trackId": 27,
-      "trackName": "Umåker"
-    },
-    {
-      "type": "V5",
-      "id": "V5_2026-12-25_83_1",
-      "date": "2026-12-25",
-      "startTime": "2026-12-25T17:46:02",
-      "status": "results",
-      "trackId": 83,
-      "trackName": "Orkla"
-    },
     {
       "type": "V75",
       "id": "V75_2026-12-26_5_5",
