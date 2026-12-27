@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-27T12:12:22Z",
+  "updated": "2026-12-27T21:37:18Z",
   "games": [
     {
       "type": "V75",
       "id": "V75_2026-12-27_32_5",
       "date": "2026-12-27",
-      "startTime": "2026-12-27T15:00:00",
-      "status": "bettable",
+      "startTime": "2026-12-27T15:01:25",
+      "status": "results",
       "trackId": 32,
       "trackName": "Örebro"
     },
@@ -14,8 +14,8 @@
       "type": "V5",
       "id": "V5_2026-12-27_32_7",
       "date": "2026-12-27",
-      "startTime": "2026-12-27T15:46:00",
-      "status": "bettable",
+      "startTime": "2026-12-27T15:49:53",
+      "status": "results",
       "trackId": 32,
       "trackName": "Örebro"
     },
@@ -135,6 +135,24 @@
       "status": "bettable",
       "trackId": 8,
       "trackName": "Axevalla"
+    },
+    {
+      "type": "V75",
+      "id": "V75_2027-01-02_23_5",
+      "date": "2027-01-02",
+      "startTime": "2027-01-02T15:00:00",
+      "status": "upcoming",
+      "trackId": 23,
+      "trackName": "Romme"
+    },
+    {
+      "type": "V5",
+      "id": "V5_2027-01-02_23_7",
+      "date": "2027-01-02",
+      "startTime": "2027-01-02T15:46:00",
+      "status": "upcoming",
+      "trackId": 23,
+      "trackName": "Romme"
     }
   ]
 }
