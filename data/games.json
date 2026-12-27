@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T02:58:44Z",
+  "updated": "2026-12-27T12:12:22Z",
   "games": [
     {
       "type": "V75",
@@ -123,7 +123,7 @@
       "id": "V75_2026-12-31_8_5",
       "date": "2026-12-31",
       "startTime": "2026-12-31T15:00:00",
-      "status": "upcoming",
+      "status": "bettable",
       "trackId": 8,
       "trackName": "Axevalla"
     },
@@ -132,7 +132,7 @@
       "id": "V5_2026-12-31_8_7",
       "date": "2026-12-31",
       "startTime": "2026-12-31T15:46:00",
-      "status": "upcoming",
+      "status": "bettable",
       "trackId": 8,
       "trackName": "Axevalla"
     }
