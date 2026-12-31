@@ -1,42 +1,6 @@
 {
-  "updated": "2026-12-30T23:00:21Z",
+  "updated": "2026-12-31T03:58:26Z",
   "games": [
-    {
-      "type": "V5",
-      "id": "V5_2026-12-30_6_4",
-      "date": "2026-12-30",
-      "startTime": "2026-12-30T13:26:06",
-      "status": "results",
-      "trackId": 6,
-      "trackName": "Åby"
-    },
-    {
-      "type": "V5",
-      "id": "V5_2026-12-30_11_3",
-      "date": "2026-12-30",
-      "startTime": "2026-12-30T15:22:11",
-      "status": "results",
-      "trackId": 11,
-      "trackName": "Boden"
-    },
-    {
-      "type": "V75",
-      "id": "V75_2026-12-30_78_3",
-      "date": "2026-12-30",
-      "startTime": "2026-12-30T19:31:19",
-      "status": "results",
-      "trackId": 78,
-      "trackName": "Bjerke"
-    },
-    {
-      "type": "V5",
-      "id": "V5_2026-12-30_78_5",
-      "date": "2026-12-30",
-      "startTime": "2026-12-30T20:17:15",
-      "status": "results",
-      "trackId": 78,
-      "trackName": "Bjerke"
-    },
     {
       "type": "V75",
       "id": "V75_2026-12-31_8_5",
