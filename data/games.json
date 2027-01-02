@@ -1,24 +1,6 @@
 {
-  "updated": "2027-01-01T22:57:04Z",
+  "updated": "2027-01-02T03:48:06Z",
   "games": [
-    {
-      "type": "GS75",
-      "id": "GS75_2027-01-01_19_4",
-      "date": "2027-01-01",
-      "startTime": "2027-01-01T15:01:07",
-      "status": "results",
-      "trackId": 19,
-      "trackName": "Kalmar"
-    },
-    {
-      "type": "V64",
-      "id": "V64_2027-01-01_82_3",
-      "date": "2027-01-01",
-      "startTime": "2027-01-01T19:31:11",
-      "status": "results",
-      "trackId": 82,
-      "trackName": "Jarlsberg"
-    },
     {
       "type": "V75",
       "id": "V75_2027-01-02_23_5",
